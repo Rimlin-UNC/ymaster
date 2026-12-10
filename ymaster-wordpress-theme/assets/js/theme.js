@@ -20,9 +20,9 @@
     });
   }
 
-  const form = document.querySelector('[data-estimate-form]');
-  const output = document.querySelector('[data-estimate-output]');
-  if (form && output) {
+  const bindEstimate = (form) => {
+    const output = form.parentElement.querySelector('[data-estimate-output]') || document.querySelector('[data-estimate-output]');
+    if (!output) return;
     const render = () => {
       const data = new FormData(form);
       const area = Math.min(500, Math.max(30, Number(data.get('area')) || 0));
@@ -34,5 +34,6 @@
     form.addEventListener('submit', (event) => { event.preventDefault(); render(); });
     form.addEventListener('input', render);
     render();
-  }
+  };
+  document.querySelectorAll('[data-estimate-form]').forEach(bindEstimate);
 })();
