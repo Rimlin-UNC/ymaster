@@ -260,7 +260,7 @@ function generatePDF(state: CalcState, costs: ReturnType<typeof calculateCosts>,
         <div style="text-align:right;font-size:12px;opacity:0.8;">
           <div>ООО «Ямастер»</div>
           <div>+7 (999) 123-45-67</div>
-          <div>info@yamaster.ru</div>
+          <div>info@ymaster.ru</div>
         </div>
       </div>
     </div>
@@ -342,8 +342,8 @@ function generatePDF(state: CalcState, costs: ReturnType<typeof calculateCosts>,
       <p style="font-size:11px;color:#86868b;margin-bottom:4px;">* Цены актуальны на дату расчёта. Гарантия на конструкцию — 25 лет.</p>
       <p style="font-size:11px;color:#86868b;margin-bottom:12px;">* Поэтапная оплата: 30% / 30% / 30% / 10%.</p>
       <div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#555;">
-        <div><strong>ООО «Ямастер»</strong> · yamaster.ru</div>
-        <div>+7 (999) 123-45-67 · info@yamaster.ru</div>
+        <div><strong>ООО «Ямастер»</strong> · ymaster.ru</div>
+        <div>+7 (999) 123-45-67 · info@ymaster.ru</div>
       </div>
     </div>
   </div>
@@ -375,7 +375,7 @@ async function handleShare(state: CalcState, costs: ReturnType<typeof calculateC
 📊 Цена за м²: ${fp(costs.pricePerM2)} ₽/м²
 💚 Экономия vs кирпич: ${fp(costs.savings)} ₽
 
-🔗 Рассчитайте свой дом на yamaster.ru`;
+🔗 Рассчитайте свой дом на ymaster.ru`;
 
   if (navigator.share) {
     try {

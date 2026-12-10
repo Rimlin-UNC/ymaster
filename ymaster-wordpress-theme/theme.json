@@ -1,0 +1,67 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.2/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "780px",
+      "wideSize": "1200px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        { "slug": "ink", "name": "Тёмный текст", "color": "#1d1d1f" },
+        { "slug": "muted", "name": "Серый текст", "color": "#707078" },
+        { "slug": "brand-gold", "name": "Акцент Ymaster", "color": "#f2a900" },
+        { "slug": "gold-dark", "name": "Тёмный акцент", "color": "#a16d00" },
+        { "slug": "surface", "name": "Светлый фон", "color": "#f7f7f8" },
+        { "slug": "white", "name": "Белый", "color": "#ffffff" }
+      ]
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        { "slug": "small", "name": "Маленький", "size": "12px" },
+        { "slug": "medium", "name": "Средний", "size": "24px" },
+        { "slug": "large", "name": "Большой", "size": "48px" },
+        { "slug": "x-large", "name": "Очень большой", "size": "88px" }
+      ],
+      "units": ["px", "rem", "%", "vw"]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "slug": "system",
+          "name": "Системный sans-serif"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "small", "name": "Маленький", "size": "14px" },
+        { "slug": "medium", "name": "Обычный", "size": "16px" },
+        { "slug": "large", "name": "Крупный", "size": "24px" },
+        { "slug": "x-large", "name": "Очень крупный", "size": "40px" }
+      ]
+    }
+  },
+  "styles": {
+    "color": { "text": "#1d1d1f", "background": "#ffffff" },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--system)",
+      "fontSize": "16px",
+      "lineHeight": "1.65"
+    },
+    "elements": {
+      "heading": { "typography": { "fontWeight": "700", "lineHeight": "1.16" } },
+      "link": { "color": { "text": "#986500" } },
+      "button": {
+        "border": { "radius": "999px" },
+        "color": { "text": "#ffffff", "background": "#f2a900" },
+        "typography": { "fontWeight": "700" },
+        "spacing": { "padding": { "top": "14px", "right": "24px", "bottom": "14px", "left": "24px" } }
+      }
+    }
+  }
+}
