@@ -29,9 +29,9 @@ export function Footer() {
                 <Phone className="w-4 h-4" />
                 +7 (999) 123-45-67
               </a>
-              <a href="mailto:info@yamaster.ru" className="flex items-center gap-2 text-sm text-white/70 hover:text-[#FFA600] transition-colors">
+              <a href="mailto:info@ymaster.ru" className="flex items-center gap-2 text-sm text-white/70 hover:text-[#FFA600] transition-colors">
                 <Mail className="w-4 h-4" />
-                info@yamaster.ru
+                info@ymaster.ru
               </a>
               <div className="flex items-center gap-2 text-sm text-white/70">
                 <MapPin className="w-4 h-4 flex-shrink-0" />

@@ -1,0 +1,1 @@
+<section class="section"><div class="container"><div class="cta-band" style="border-radius:26px"><p class="eyebrow" style="color:#fff">Готовы начать?</p><h2>Обсудим ваш будущий дом?</h2><p>Подготовим предварительную смету и ответим на вопросы о технологии, сроках и комплектации.</p><a class="button button-light" href="#contacts">Получить консультацию</a></div></div></section>
