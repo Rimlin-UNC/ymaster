@@ -2,6 +2,9 @@
 /** Theme bootstrap. */
 if (!defined('ABSPATH')) { exit; }
 
+require get_template_directory() . '/inc/blocks.php';
+require get_template_directory() . '/inc/demo-content.php';
+
 function ymaster_setup() {
     load_theme_textdomain('ymaster', get_template_directory() . '/languages');
     add_theme_support('title-tag'); add_theme_support('post-thumbnails'); add_theme_support('responsive-embeds');
@@ -28,11 +31,12 @@ function ymaster_register_content_types() {
 add_action('init', 'ymaster_register_content_types');
 function ymaster_register_patterns() {
     register_block_pattern_category('ymaster', array('label' => 'Ямастер — секции сайта'));
-    $sections = array('hero', 'stats', 'panels', 'advantages', 'services-grid', 'process', 'projects-grid', 'calculator-cta', 'reviews', 'articles-grid', 'faq', 'cta', 'contact');
-    foreach ($sections as $pattern) { $file = get_template_directory() . '/patterns/' . $pattern . '.php'; if (file_exists($file)) require $file; }
+    $all_sections = array('hero', 'stats', 'panels', 'advantages', 'services-grid', 'process', 'projects-grid', 'calculator-cta', 'reviews', 'articles-grid', 'faq', 'cta', 'contact', 'page-header', 'text-image', 'price-table', 'calculator-block', 'contact-form-block');
+    foreach ($all_sections as $pattern) { $file = get_template_directory() . '/patterns/' . $pattern . '.php'; if (file_exists($file)) require $file; }
+    $homepage_order = array('hero', 'stats', 'panels', 'advantages', 'services-grid', 'process', 'projects-grid', 'calculator-cta', 'reviews', 'articles-grid', 'faq', 'cta', 'contact');
     $registry = WP_Block_Patterns_Registry::get_instance();
     $homepage_blocks = array();
-    foreach ($sections as $pattern) {
+    foreach ($homepage_order as $pattern) {
         $registered = $registry->get_registered('ymaster/' . $pattern);
         if ($registered && !empty($registered['content'])) $homepage_blocks[] = $registered['content'];
     }

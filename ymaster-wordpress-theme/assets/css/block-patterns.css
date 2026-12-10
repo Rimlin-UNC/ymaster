@@ -44,3 +44,22 @@
   .ym-query .wp-block-post-template.is-layout-grid { grid-template-columns: 1fr; gap: 17px; }
   .ym-query-card .wp-block-post-featured-image.card-image { height: 220px; }
 }
+
+/* ---- Собственные блоки Ямастер (калькулятор, форма заявки) ---- */
+.ym-calculator, .ym-contact-block { max-width: 780px; margin-inline: auto; }
+.ym-calculator > p, .ym-contact-block > p { color: var(--muted); }
+.ym-block-preview { padding: 18px; border: 1px dashed var(--line); border-radius: 16px; }
+.ym-block-note { font-size: .85rem; color: var(--muted); background: var(--soft); border-radius: 10px; padding: 10px 14px; }
+
+/* ---- Секции-заголовки страниц ---- */
+.ym-page-header { padding-block: 70px 30px; }
+.ym-page-header h1 { margin-block: .15em .3em; }
+
+/* ---- Таблица цен ---- */
+.ym-price-table table { border-radius: 16px; overflow: hidden; }
+.ym-price-table tr:first-child td { background: var(--ink); color: #fff; border-color: var(--ink); font-weight: 700; }
+.ym-price-table td { padding: 13px 16px; }
+.ym-price-table tr:nth-child(odd):not(:first-child) td { background: var(--soft); }
+
+/* ---- Редакторские стили блоков ---- */
+.editor-styles-wrapper .ym-block-preview { border: 1px dashed var(--line); }
